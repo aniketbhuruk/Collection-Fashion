@@ -1,0 +1,729 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "The Riviera Linen Shirt",
+      "category": "Men",
+      "subcategory": "Shirts",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=1000&q=85",
+      "price": 12800,
+      "discount_price": 9600,
+      "description": "An easy, considered essential in airy European linen. Cut with a relaxed silhouette, mother-of-pearl buttons and the promise of another long afternoon.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Ivory",
+        "Sand",
+        "Midnight"
+      ],
+      "rating": 4.8,
+      "stock": 16
+    },
+    {
+      "id": 2,
+      "name": "Sculpted Evening Dress",
+      "category": "Women",
+      "subcategory": "Dresses",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1000&q=85",
+      "price": 24900,
+      "discount_price": 19900,
+      "description": "A study in soft structure. This flowing occasion dress pairs a beautifully defined waist with an understated, floor-skimming line.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "Wine",
+        "Ivory"
+      ],
+      "rating": 4.9,
+      "stock": 9
+    },
+    {
+      "id": 3,
+      "name": "Atelier Straight-Leg Denim",
+      "category": "Men",
+      "subcategory": "Jeans",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1000&q=85",
+      "price": 15900,
+      "discount_price": 12900,
+      "description": "Japanese-inspired denim, cut to wear in beautifully. A clean straight leg and considered detailing make this a forever favourite.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Indigo",
+        "Washed Black"
+      ],
+      "rating": 4.6,
+      "stock": 21
+    },
+    {
+      "id": 4,
+      "name": "The Modern Heirloom Saree",
+      "category": "Women",
+      "subcategory": "Sarees",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
+      "price": 32900,
+      "discount_price": 27900,
+      "description": "A contemporary heirloom woven with a light hand and a luminous finish. Made for celebrations, and for the stories after them.",
+      "sizes": [
+        "Free size"
+      ],
+      "colors": [
+        "Champagne",
+        "Rose"
+      ],
+      "rating": 5,
+      "stock": 7
+    },
+    {
+      "id": 5,
+      "name": "Cotton-Cashmere T-Shirt",
+      "category": "Men",
+      "subcategory": "T-Shirts",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1000&q=85",
+      "price": 18400,
+      "discount_price": 14900,
+      "description": "Soft-spun cotton meets a touch of cashmere in this refined everyday tee. The easy fit is finished with a clean neckline.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Oat",
+        "Charcoal",
+        "Olive"
+      ],
+      "rating": 4.7,
+      "stock": 18
+    },
+    {
+      "id": 6,
+      "name": "The Satin Evening Top",
+      "category": "Women",
+      "subcategory": "Tops",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=1000&q=85",
+      "price": 14600,
+      "discount_price": 11900,
+      "description": "A fluid, luminous satin top with a graceful drape and a soft, considered finish. Equally at home with tailored trousers or your favourite denim.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Cocoa",
+        "Black",
+        "Pearl"
+      ],
+      "rating": 4.6,
+      "stock": 12
+    },
+    {
+      "id": 7,
+      "name": "The Weekend Leather Jacket",
+      "category": "Men",
+      "subcategory": "Jackets",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85",
+      "price": 38900,
+      "discount_price": 32900,
+      "description": "An effortless outer layer in supple, responsibly sourced leather. Clean lines, thoughtful hardware and a fit that only gets better with time.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Espresso",
+        "Black"
+      ],
+      "rating": 4.9,
+      "stock": 5
+    },
+    {
+      "id": 8,
+      "name": "Hand-finished Leather Loafers",
+      "category": "Women",
+      "subcategory": "Shoes",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&fit=crop&w=1000&q=85",
+      "price": 21900,
+      "discount_price": 18400,
+      "description": "A timeless shape, thoughtfully finished by hand in polished leather. Cushioned insoles make these as comfortable as they are considered.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "colors": [
+        "Black",
+        "Tan"
+      ],
+      "rating": 4.8,
+      "stock": 14
+    },
+    {
+      "id": 9,
+      "name": "Embroidered Occasion Kurta",
+      "category": "Women",
+      "subcategory": "Kurtis",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.pexels.com/photos/8770996/pexels-photo-8770996.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "price": 19700,
+      "discount_price": 15900,
+      "description": "Delicate hand-inspired embroidery lends a quiet richness to this occasion-ready kurta. Crafted in a breathable, beautifully draping fabric.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Ivory",
+        "Sage"
+      ],
+      "rating": 4.7,
+      "stock": 11
+    },
+    {
+      "id": 10,
+      "name": "The Modern Bandhgala",
+      "category": "Men",
+      "subcategory": "Traditional Wear",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=1000&q=85",
+      "price": 35900,
+      "discount_price": 29900,
+      "description": "A modern bandhgala in fine, breathable wool. Its clean, collar-led silhouette is gently tailored through the shoulders for a refined occasion look.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Midnight",
+        "Stone"
+      ],
+      "rating": 4.8,
+      "stock": 8
+    },
+    {
+      "id": 11,
+      "name": "Everyday Gold Hoops",
+      "category": "Women",
+      "subcategory": "Accessories",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=85",
+      "price": 8900,
+      "discount_price": 6900,
+      "description": "Sculptural, lightweight hoops with a warm gold finish. A considered finishing touch, designed to become part of your everyday.",
+      "sizes": [
+        "One size"
+      ],
+      "colors": [
+        "Gold"
+      ],
+      "rating": 4.9,
+      "stock": 26
+    },
+    {
+      "id": 12,
+      "name": "The City Run Sneaker",
+      "category": "Men",
+      "subcategory": "Shoes",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85",
+      "price": 16900,
+      "discount_price": 13900,
+      "description": "A considered take on an everyday icon: tactile panels, a cushioned sole and a versatile silhouette built for moving through the city.",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "Oxblood",
+        "White"
+      ],
+      "rating": 4.5,
+      "stock": 19
+    },
+    {
+      "id": 13,
+      "name": "The Everyday Straight Jean",
+      "category": "Women",
+      "subcategory": "Jeans",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=85",
+      "price": 14900,
+      "discount_price": 11900,
+      "description": "A flattering, easy straight leg in soft, structured denim. Designed to go with everything and feel like a favourite from day one.",
+      "sizes": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "colors": [
+        "Indigo",
+        "Washed Black"
+      ],
+      "rating": 4.7,
+      "stock": 17
+    },
+    {
+      "id": 14,
+      "name": "The Oxford Weekend Shirt",
+      "category": "Men",
+      "subcategory": "Shirts",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=1000&q=85",
+      "price": 13900,
+      "discount_price": 10900,
+      "description": "A crisp cotton Oxford with an easy shape and a soft, lived-in finish. A versatile layer for slower mornings and long afternoons.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky",
+        "White",
+        "Blue"
+      ],
+      "rating": 4.7,
+      "stock": 15
+    },
+    {
+      "id": 15,
+      "name": "The City Trench Coat",
+      "category": "Women",
+      "subcategory": "Outerwear",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85",
+      "price": 32900,
+      "discount_price": 27900,
+      "description": "A beautifully fluid layer with a defined waist and thoughtful finishing. Made for changing skies and plans that don't need a reason.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Camel",
+        "Black"
+      ],
+      "rating": 4.8,
+      "stock": 8
+    },
+    {
+      "id": 16,
+      "name": "The Soft Tailored Trouser",
+      "category": "Women",
+      "subcategory": "Trousers",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1509551388413-e18d0ac5d495?auto=format&fit=crop&w=1000&q=85",
+      "price": 16900,
+      "discount_price": 13900,
+      "description": "A relaxed straight-leg trouser with the comfort of your favourite denim and the polish of considered tailoring.",
+      "sizes": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "colors": [
+        "Stone",
+        "Black"
+      ],
+      "rating": 4.6,
+      "stock": 13
+    },
+    {
+      "id": 17,
+      "name": "The Weekend Polo",
+      "category": "Men",
+      "subcategory": "T-Shirts",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=1000&q=85",
+      "price": 11900,
+      "discount_price": 9400,
+      "description": "An easy cotton polo with a clean placket and a soft hand. Just the right amount of polish for everyday plans.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Navy",
+        "Olive"
+      ],
+      "rating": 4.5,
+      "stock": 22
+    },
+    {
+      "id": 18,
+      "name": "The Evening Edit Midi",
+      "category": "Women",
+      "subcategory": "Dresses",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1000&q=85",
+      "price": 22900,
+      "discount_price": 18900,
+      "description": "A graceful midi with a softly defined shape and a quietly striking finish. Ready for dinner plans, celebrations, and everything between.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "Rose",
+        "Sage"
+      ],
+      "rating": 4.8,
+      "stock": 10
+    },
+    {
+      "id": 20,
+      "name": "The Everyday Crossbody",
+      "category": "Women",
+      "subcategory": "Accessories",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1000&q=85",
+      "price": 18900,
+      "discount_price": 15900,
+      "description": "A compact, considered companion with room for the little essentials. Finished with an adjustable strap for hands-free days.",
+      "sizes": [
+        "One size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Cocoa"
+      ],
+      "rating": 4.8,
+      "stock": 11
+    },
+    {
+      "id": 21,
+      "name": "The Classic Leather Derby",
+      "category": "Men",
+      "subcategory": "Shoes",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=1000&q=85",
+      "price": 24900,
+      "discount_price": 20900,
+      "description": "A timeless leather derby with a clean profile and a comfortable, considered fit. An easy choice for well-dressed days.",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "rating": 4.7,
+      "stock": 9
+    },
+    {
+      "id": 22,
+      "name": "The Draped Occasion Top",
+      "category": "Women",
+      "subcategory": "Tops",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=1000&q=85",
+      "price": 13900,
+      "discount_price": 11200,
+      "description": "Soft draping and a beautifully simple neckline make this an effortless piece to dress up or down. A little occasion, whenever you like.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Ivory",
+        "Black",
+        "Cocoa"
+      ],
+      "rating": 4.6,
+      "stock": 16
+    },
+    {
+      "id": 23,
+      "name": "The Heritage Nehru Jacket",
+      "category": "Men",
+      "subcategory": "Traditional Wear",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&q=85",
+      "price": 28900,
+      "discount_price": 23900,
+      "description": "A refined layer for celebrations and meaningful evenings. Clean lines and a modern fit keep this heritage-inspired piece feeling current.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Midnight",
+        "Ivory"
+      ],
+      "rating": 4.8,
+      "stock": 7
+    },
+    {
+      "id": 24,
+      "name": "The Walk-Everywhere Ballet Flat",
+      "category": "Women",
+      "subcategory": "Shoes",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=85",
+      "price": 15900,
+      "discount_price": 12900,
+      "description": "A beautifully simple flat with a softly rounded toe and a flexible sole. Designed for long days and even longer walks.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "colors": [
+        "Black",
+        "Tan",
+        "Red"
+      ],
+      "rating": 4.7,
+      "stock": 18
+    },
+    {
+      "id": 25,
+      "name": "The Weekend Denim Jacket",
+      "category": "Men",
+      "subcategory": "Jackets",
+      "collection": [
+        "new",
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1000&q=85",
+      "price": 22900,
+      "discount_price": 18900,
+      "description": "A dependable denim layer with a relaxed shape and considered hardware. Made for layering, and for all the places the day takes you.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Indigo",
+        "Washed Black"
+      ],
+      "rating": 4.6,
+      "stock": 14
+    },
+    {
+      "id": 46,
+      "name": "The Relaxed Vintage Jean",
+      "category": "Men",
+      "subcategory": "Jeans",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=85",
+      "price": 16900,
+      "discount_price": 13900,
+      "description": "Relaxed through the leg with a soft, worn-in finish. A versatile denim favourite with room to move.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Vintage Blue",
+        "Washed Black"
+      ],
+      "rating": 4.6,
+      "stock": 15
+    },
+    {
+      "id": 60,
+      "name": "The Straight-Cut Everyday Jean",
+      "category": "Women",
+      "subcategory": "Jeans",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1000&q=85",
+      "price": 14900,
+      "discount_price": 11900,
+      "description": "A straight-cut jean with a comfortable rise and an easy, versatile wash. Made to work with the pieces already in your wardrobe.",
+      "sizes": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "colors": [
+        "Indigo",
+        "Black"
+      ],
+      "rating": 4.6,
+      "stock": 16
+    },
+    {
+      "id": 68,
+      "name": "The Weekend Quilted Jacket",
+      "category": "Women",
+      "subcategory": "Outerwear",
+      "collection": [
+        "trending"
+      ],
+      "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85",
+      "price": 28900,
+      "discount_price": 24900,
+      "description": "A lightweight quilted layer with an easy shape and thoughtful details. Made to bring warmth without weighing you down.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Black"
+      ],
+      "rating": 4.6,
+      "stock": 11
+    },
+    {
+      "id": 69,
+      "name": "The Ruby City Kurti",
+      "category": "Women",
+      "subcategory": "Kurtis",
+      "collection": [
+        "new"
+      ],
+      "image": "https://images.pexels.com/photos/35521738/pexels-photo-35521738.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "price": 17900,
+      "discount_price": 14900,
+      "description": "A striking red kurti with a graceful everyday silhouette. Designed to bring a little colour to workdays, dinners, and celebrations.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Ruby",
+        "Black"
+      ],
+      "rating": 4.8,
+      "stock": 12
+    }
+  ]
+}
